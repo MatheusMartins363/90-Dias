@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="Pt-br">
+<head>
+    <meta charset="UTF-8">
+    <link rel="stylesheet" href="style.css"> 
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>90 Dias de Constancia</title>
+</head>
+<body>
+    <main class="container">
+        <h1>90 Dias de Constância</h1>
+
+        <p class="purpose">Este projeto não é sobre controlar resultados.<br>
+        É sobre disciplina, entrega e amadurecimento.</p>
+
+        <section class="status">
+            <p id="dateToday"></p>
+            <p id="statusMessage"></p>
+        </section>
+
+        <button id="completeButton">
+            Concluir oração de hoje
+        </button>
+
+        <section class="note-section hidden" id="noteSection">
+            <p class="note-title">Registro do dia</p>
+            <textarea id="noteInput" placeholder="O que você sentiu hoje?"></textarea>
+            <button id="saveNote">Salvar</button>
+        </section>
+
+        <section class="progress">
+            <p id="progressText"></p>
+            <div class="bar">
+                <div class="fill" id="progressFill"></div>
+            </div>
+        </section>
+        <p class="meaning">
+            A Constância constrói quem você será,<br>
+            independentemente do resultado.
+        </p>
+    </main>
+    <script src="script.js"></script>
+</body>
+</html>
